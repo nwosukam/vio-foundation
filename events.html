@@ -1,0 +1,100 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>VIO Foundation</title>
+            <link rel="icon" href="./images/logo.png" type="image/png">
+      <link href="https://cdn.jsdelivr.net/npm/bootstrap@5.2.3/dist/css/bootstrap.min.css" rel="stylesheet" integrity="sha384-rbsA2VBKQhggwzxH7pPCaAqO46MgnOM80zW1RWuH61DGLwZJEdK2Kadq2F9CUG65" crossorigin="anonymous">
+      <link rel="stylesheet" href="./style.css">
+  </head>
+</head>
+<body>
+  
+    <nav class="navbar navbar-expand-lg bg-light fixed-top w-100">
+  <div class="container-fluid">
+    <a class="navbar-brand" href="#">VIRGINIA IFEJIKA ODUKWE FOUNDATION</a>
+    <button class="navbar-toggler" type="button" data-bs-toggle="collapse" data-bs-target="#navbarNavAltMarkup" aria-controls="navbarNavAltMarkup" aria-expanded="false" aria-label="Toggle navigation">
+      <span class="navbar-toggler-icon"></span>
+    </button>
+    <div class="collapse navbar-collapse" id="navbarNavAltMarkup">
+      <div class="navbar-nav ms-auto">
+        <a class="nav-link" href="./index.html">Home</a>
+        <a class="nav-link" href="./about-us.html">About us</a>
+        <a class="nav-link" href="./partner-with-us.html">Partner with us</a>
+        <a class="nav-link active" aria-current="page" href="./events.html">Events</a>
+        <a class="nav-link" href="./contact-us.html">Contact us</a>
+
+      </div>
+    </div>
+  </div>
+</nav>
+
+<section class="hero-section container-lg d-flex flex-column justify-content-center align-items-center text-center text-white">
+<h2 class="mb-3 bold">Transforming Futures, One Event at a Time</h2>
+<p class="intro-text mb-5">At Virginia Ifejika Odukwe Foundation , we host a variety of engaging events designed to inspire, educate, and unite our community. From annual mathematics competitions, scholarship award ceremonies, educational workshops and career talks, each event we organize is a step towards creating lasting change in the lives of children.
+<br><br>
+Our events reflect the core values of our founder—promoting learning, fostering curiosity, and celebrating the joy of education. We invite you to be a part of our upcoming events, where you’ll not only help raise awareness and funds for our mission but also engage with a community of like-minded individuals who share your passion for making a difference.
+<br><br>
+Whether you’re attending our annual VIO Mathematics Awards, held every 28th May, where successful children receive scholarship grants and prizes for stellar performance in Maths and Science, volunteering at our events, or supporting our vision through fundraising initiatives, your participation is a vital part of the positive change we’re creating. Keep an eye on our events calendar for opportunities to get involved, and help us continue the mission of our beloved educator..</p>
+
+<h2 class="bold">Take a look at the pictures from our events</h2>
+<div class="d-flex gap-5 mt-4 mb-5 flex-column flex-md-row justify-content-center align-items-center">
+
+
+  <div class="card" style="width: 18rem;">
+  <img src="./images/2026banner.jpeg" class="card-img-top" alt="2026 AWARDS">
+  <div class="card-body">
+    <h5 class="card-title">2026 vio awards</h5>
+    <a class="btn btn-outline-light" id="gallery" data-id="2026">Pictures</a>
+  </div>
+</div>
+
+
+
+  <div class="card" style="width: 18rem;">
+  <img src="./images/2025banner.jpeg" class="card-img-top" alt="2025 AWARDS">
+  <div class="card-body">
+    <h5 class="card-title">2025 vio awards</h5>
+    <a class="btn btn-outline-light" id="gallery" data-id="2025">Pictures</a>
+  </div>
+</div>
+
+
+<div class="card" style="width: 18rem;">
+  <img src="./images/2024banner.jpeg"  style="height: 18rem;"class="card-img-top" alt="2024 AWARDS">
+  <div class="card-body">
+    <h5 class="card-title">2024 vio awards</h5>
+    <a class="btn btn-outline-light" id="gallery" data-id="2024">Pictures</a>
+  </div>
+</div>
+
+
+  </div>
+
+  <h1>Upcoming Events</h1>
+  <div class="card mb-5" style="width: 300px;">
+  <div class="card-body">
+    <h1 class="card-title">2027</h1>
+    <h1 class="card-text">VIO AWARDS</h1>
+  </div>
+</div>
+
+</section>
+     <script src="https://cdn.jsdelivr.net/npm/bootstrap@5.2.3/dist/js/bootstrap.bundle.min.js" integrity="sha384-kenU1KFdBIe4zVF0s0G1M5b4hcpxyD9F7jL+jjXkk+Q2h455rYXK/7HAuoJl+0I4" crossorigin="anonymous"></script>
+
+     <script>
+      document.querySelectorAll('#gallery').forEach(button => {
+        button.addEventListener('click', () => {
+          const id = button.getAttribute('data-id');
+          openGallery(id);
+        });
+      });
+
+
+      function openGallery(id) {
+  window.location.href = `award-pictures.html?id=${id}`;
+}
+     </script>
+</body>
+</html>
